@@ -1,7 +1,7 @@
 services:
   web:
     build: .
-    container_name: tool_warehouse
+    container_name: warehouse_material
     command: sh -c "python manage.py migrate && gunicorn core.wsgi:application --bind 0.0.0.0:8003"
     ports:
       - "8003:8003"
